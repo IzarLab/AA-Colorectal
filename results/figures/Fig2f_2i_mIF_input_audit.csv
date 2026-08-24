@@ -1,0 +1,9 @@
+"panel","marker","Subtype","n_pairs","duplicate_patient_tissue_rows_averaged","minimum_value","maximum_value"
+"2F","CD8 and/or CD103","MSI",20,0,0.5742,68.1532
+"2F","CD8 and/or CD103","MSS",13,0,0.3287,14.7431
+"2G","CD8","MSI",20,0,0.126,46.16
+"2G","CD8","MSS",13,0,0.0881,11.3664
+"2H","CD103","MSI",20,0,0.0036,67.7715
+"2H","CD103","MSS",13,0,0.002,11.3776
+"2I","CD19","MSI",20,0,0.0194,30.6922
+"2I","CD19","MSS",13,0,0.0133,20.5686

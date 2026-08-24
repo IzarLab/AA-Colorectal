@@ -1,0 +1,27 @@
+panel,maintained_script,historical_source,checkpoint_or_raw_input,analysis_definition,output
+1B,scripts/fig1/fig1b_ancestry.R,historical_scripts/08_ancestry_analysis.R,merged_384_samples.vcf,EthSEQ 3D analysis,results/figures/Fig1b_EthSEQ_report.pdf
+1C,scripts/fig1/fig1c_cnv_landscape.R,historical_scripts/09_HRD_analysis.R,all_cnvs.txt; data_cna_hg19.seg; Tao_clinical.csv,Builds same-run 1-Mb matrix dependency,results/figures/Fig1c_CNV_comparison.png
+1D,scripts/fig1/fig1d.R,historical_scripts/12_Unaffected_colon.R,annotated_merged_wCNV.maf,Pre-final-filter colon cohort,results/figures/Fig1d_pre00_colon_cohort.png
+1E,scripts/fig1/fig1ef.R,historical_scripts/00_CRC_AA_Analysis.R; historical_scripts/12_Unaffected_colon.R,CUIMC_maf.RDS,Statistics calculated at runtime,results/figures/Fig1e_clonal_mutation_fraction.png
+1F,scripts/fig1/fig1ef.R,historical_scripts/04_SNV_signature_analysis.R,CUIMC_maf.RDS; signature_fits.rds,Factors selected by current top-similarity results,results/figures/Fig1f_signature_associations.png
+2A,scripts/fig2/fig2ab_tcra.R,historical_scripts/05_TCR_analysis.R,TCRA_unadjusted; annotated_merged_wsigCNV_wsigSNV.maf,Two-sided rank-sum tests,results/figures/Fig2a_TCRA_by_subtype.png
+2B,scripts/fig2/fig2ab_tcra.R,historical_scripts/05_TCR_analysis.R,TCRA_unadjusted; annotated_merged_wsigCNV_wsigSNV.maf,Patient/tissue means; paired signed-rank tests,results/figures/Fig2b_TCRA_by_tissue.png
+2C,scripts/fig2/fig2cd_immune_density.R,maintained extension,cellvit++_hovernext_paper_immune_density_all_samples.csv,Patient-level analysis,results/figures/Fig2c_CellViT_immune_density_epi_neo_gt15pct.png
+2D,scripts/fig2/fig2cd_immune_density.R,maintained extension,cellvit++_hovernext_paper_immune_density_all_samples.csv,Patient-level analysis,results/figures/Fig2d_HoverNeXt_immune_density_epi_neo_gt15pct.png
+2F-2I,scripts/fig2/fig2fi_mif.R,maintained extension,FIg 2F-2I.xlsx,Patient-level paired analysis,results/figures/Fig2f_2i_mIF_fractions.png
+3A-3D,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/02_Microbial_analysis.R; historical_scripts/microbial_functions.R,bracken.biom; final annotated MAF; Figure 3E same-run objects,Association statistics calculated at runtime,results/figures/Fig3a-d_microbe_association_volcanoes.png
+3E,scripts/fig3/fig3e_preprocessing.R,historical_scripts/13_metagenomic_QCn.R,CUIMC and AC-ICAM microbiome inputs; serialized comparison cohorts,Creates downstream taxonomy map,results/figures/Fig3e_CUIMC_vs_ACICAM.png
+4A-4B,scripts/fig4/fig4_sparcc.R,historical_scripts/02_Microbial_analysis.R; historical_scripts/microbial_functions.R,same-run Figure 3 microbiome object,Full rebuild recomputes SparCC and Mclust,results/figures/Fig4_SparCC_clusters.png
+S1,scripts/supplementary/figS1.R,historical_scripts/07_HLA_analysis.R,HLA result files; population frequency tables,Calculated allele frequencies,results/figures/FigS1_HLA_frequency_comparison.png
+S2,scripts/supplementary/figS2.R,historical_scripts/10_CNV_benchmark.R,Purity_ploidies.txt; all_cnvs.txt; specimen metadata,Matched-sample benchmark,results/figures/FigS2_CNV_benchmark.png
+S3A,scripts/supplementary/figS3a.R,historical_scripts/09_HRD_analysis.R,same-run Fig1c_CNV_1Mb_matrices.rds,TCGA landscape,results/figures/FigS3a_TCGA_CNV_landscape.png
+S3B,scripts/supplementary/figS3b.R,historical_scripts/09_HRD_analysis.R,same-run Fig1c_CNV_1Mb_matrices.rds,Complete-case correlation; no zero imputation,results/figures/FigS3b_CUIMC_TCGA_CNV_concordance.png
+S4,scripts/supplementary/figS4.R,historical_scripts/12_Unaffected_colon.R,CUIMC checkpoint; TCGA MC3,Declared labels mapped by exact gene identity,results/figures/FigS4_CUIMC_TCGA_mutation_concordance.png
+S6A-S6B,scripts/supplementary/figS6_rank_survey.R,historical_scripts/04_SNV_signature_analysis.R,SBS96 and ID83 tally matrices,NMF rank surveys,results/figures/Figure_S6_SBS_96_rank_survey.png
+S7A-S7C,scripts/supplementary/figS7.R,historical_scripts/04_SNV_signature_analysis.R,signature_fits.rds; annotated signature checkpoint,Group counts and tests calculated at runtime,results/figures/FigS7_smoking_signature.png
+S8,scripts/supplementary/figS8.R,historical_scripts/06_pathway_analysis.R,TCRA checkpoint; current KEGG hsa04612,Network-dependent KEGG definition,results/figures/FigS8_APM_mutations_and_TCRA.png
+S9A,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/02_Microbial_analysis.R,microbiome objects; contaminant lists,Shares Figure 3 preprocessing,results/figures/FigS9a_contaminant_abundance.png
+S10A-S10C,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/13_metagenomic_QCn.R,same-run taxonomy map; cohort microbiomes,Shares Figure 3 preprocessing,results/figures/FigS10a-c_metagenomic_concordance.png
+S12,scripts/supplementary/figS12.R,historical_scripts/03_CNV_analysis.R,cnv_agg_batch; pks metadata,Specimen-level all-site comparison,results/figures/FigS12_CNV_signatures_by_pks.png
+S13,scripts/supplementary/figS13.R,historical_scripts/14_mini_validations.R,bracken.biom; HLA-stage checkpoint,Runtime one-sided Wilcoxon test,results/figures/FigS13_age_by_pks.png
+S14A,scripts/supplementary/figS14a.R,historical_scripts/01_Hypermutator_detection.R; historical_scripts/14_mini_validations.R,all_samples.msisensor,Declared MSI threshold,results/figures/FigS14a_MSI_rank.png

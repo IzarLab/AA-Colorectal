@@ -1,0 +1,7 @@
+"Model","Group","test","n_1","n_2","p_value","coverage_cutoff"
+"CellViT++","MSI","Two-sided exact Wilcoxon signed-rank test",15,15,0.0067138671875,0.15
+"CellViT++","MSS","Two-sided exact Wilcoxon signed-rank test",102,102,0.000275381641996849,0.15
+"Hover-NeXt","MSI","Two-sided exact Wilcoxon signed-rank test",15,15,0.00836181640625,0.15
+"Hover-NeXt","MSS","Two-sided exact Wilcoxon signed-rank test",102,102,0.000652813507601216,0.15
+"CellViT++","MSS_vs_MSI_log2_fold_change","Two-sided exact Mann-Whitney U test on log2(Tumor/Normal)",102,15,0.0482623825172219,0.15
+"Hover-NeXt","MSS_vs_MSI_log2_fold_change","Two-sided exact Mann-Whitney U test on log2(Tumor/Normal)",102,15,0.0817244079539455,0.15

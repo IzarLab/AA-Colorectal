@@ -1,0 +1,4 @@
+"comparison","n","comparison_values","statistic","p_value","test"
+"Purity",148,NA,0.869827831917956,1.20223680170662e-46,"Pearson correlation"
+"Ploidy",161,NA,0.778774544002173,5.08646549911984e-34,"Pearson correlation"
+"CNV profile correlation",161,25760,270419,6.3857109990264e-81,"Wilcoxon rank-sum"

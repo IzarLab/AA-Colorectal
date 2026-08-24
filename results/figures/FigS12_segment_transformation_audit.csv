@@ -1,0 +1,3 @@
+"transformation","role","n_segments","median_absolute_error_vs_rounded_cn","proportion_within_half_copy"
+"2 * exp(stored value)","publication analysis",4776,0.3545613629788,0.787688442211055
+"2^(stored value + 1)","sensitivity interpretation",4776,0.510752812520854,0.47927135678392

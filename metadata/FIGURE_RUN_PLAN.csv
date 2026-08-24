@@ -1,0 +1,33 @@
+figure_panel,status,maintained_script,historical_source,input,output,notes
+1A,source asset,,manual schematic,data/raw/Figure/Panel_genomic.svg,,No analytical code
+1B,supported,scripts/fig1/fig1b_ancestry.R,historical_scripts/08_ancestry_analysis.R,merged_384_samples.vcf,results/figures/Fig1b_EthSEQ_report.pdf,EthSEQ 3D analysis
+1C,supported,scripts/fig1/fig1c_cnv_landscape.R,historical_scripts/09_HRD_analysis.R,all_cnvs.txt; data_cna_hg19.seg; Tao_clinical.csv,results/figures/Fig1c_CNV_comparison.png,Builds same-run 1-Mb matrix dependency
+1D,supported,scripts/fig1/fig1d.R,historical_scripts/12_Unaffected_colon.R,annotated_merged_wCNV.maf,results/figures/Fig1d_pre00_colon_cohort.png,Pre-final-filter colon cohort
+1E,supported,scripts/fig1/fig1ef.R,historical_scripts/00_CRC_AA_Analysis.R; historical_scripts/12_Unaffected_colon.R,CUIMC_maf.RDS,results/figures/Fig1e_clonal_mutation_fraction.png,Statistics calculated at runtime
+1F,supported,scripts/fig1/fig1ef.R,historical_scripts/04_SNV_signature_analysis.R,CUIMC_maf.RDS; signature_fits.rds,results/figures/Fig1f_signature_associations.png,Factors selected by current top-similarity results
+2A,supported,scripts/fig2/fig2ab_tcra.R,historical_scripts/05_TCR_analysis.R,TCRA_unadjusted; annotated_merged_wsigCNV_wsigSNV.maf,results/figures/Fig2a_TCRA_by_subtype.png,Two-sided rank-sum tests
+2B,supported,scripts/fig2/fig2ab_tcra.R,historical_scripts/05_TCR_analysis.R,TCRA_unadjusted; annotated_merged_wsigCNV_wsigSNV.maf,results/figures/Fig2b_TCRA_by_tissue.png,Patient/tissue means; paired signed-rank tests
+2C,supported,scripts/fig2/fig2cd_immune_density.R,maintained extension,cellvit++_hovernext_paper_immune_density_all_samples.csv,results/figures/Fig2c_CellViT_immune_density_epi_neo_gt15pct.png,Patient-level analysis
+2D,supported,scripts/fig2/fig2cd_immune_density.R,maintained extension,cellvit++_hovernext_paper_immune_density_all_samples.csv,results/figures/Fig2d_HoverNeXt_immune_density_epi_neo_gt15pct.png,Patient-level analysis
+2E,manual,,manual/external,,,Source image bundle required
+2F-2I,supported,scripts/fig2/fig2fi_mif.R,maintained extension,FIg 2F-2I.xlsx,results/figures/Fig2f_2i_mIF_fractions.png,Patient-level paired analysis
+3A-3D,supported,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/02_Microbial_analysis.R; historical_scripts/microbial_functions.R,bracken.biom; final annotated MAF; Figure 3E same-run objects,results/figures/Fig3a-d_microbe_association_volcanoes.png,Association statistics calculated at runtime
+3E,supported,scripts/fig3/fig3e_preprocessing.R,historical_scripts/13_metagenomic_QCn.R,CUIMC and AC-ICAM microbiome inputs; serialized comparison cohorts,results/figures/Fig3e_CUIMC_vs_ACICAM.png,Creates downstream taxonomy map
+4A-4B,supported,scripts/fig4/fig4_sparcc.R,historical_scripts/02_Microbial_analysis.R; historical_scripts/microbial_functions.R,same-run Figure 3 microbiome object,results/figures/Fig4_SparCC_clusters.png,Full rebuild recomputes SparCC and Mclust
+S1,supported,scripts/supplementary/figS1.R,historical_scripts/07_HLA_analysis.R,HLA result files; population frequency tables,results/figures/FigS1_HLA_frequency_comparison.png,Calculated allele frequencies
+S2,supported,scripts/supplementary/figS2.R,historical_scripts/10_CNV_benchmark.R,Purity_ploidies.txt; all_cnvs.txt; specimen metadata,results/figures/FigS2_CNV_benchmark.png,Matched-sample benchmark
+S3A,supported,scripts/supplementary/figS3a.R,historical_scripts/09_HRD_analysis.R,same-run Fig1c_CNV_1Mb_matrices.rds,results/figures/FigS3a_TCGA_CNV_landscape.png,TCGA landscape
+S3B,supported,scripts/supplementary/figS3b.R,historical_scripts/09_HRD_analysis.R,same-run Fig1c_CNV_1Mb_matrices.rds,results/figures/FigS3b_CUIMC_TCGA_CNV_concordance.png,Complete-case correlation; no zero imputation
+S4,supported,scripts/supplementary/figS4.R,historical_scripts/12_Unaffected_colon.R,CUIMC checkpoint; TCGA MC3,results/figures/FigS4_CUIMC_TCGA_mutation_concordance.png,Declared labels mapped by exact gene identity
+S5,manual,,manual/external,,,Histology source images required
+S6A-S6B,supported,scripts/supplementary/figS6_rank_survey.R,historical_scripts/04_SNV_signature_analysis.R,SBS96 and ID83 tally matrices,results/figures/Figure_S6_SBS_96_rank_survey.png,NMF rank surveys
+S7A-S7C,supported,scripts/supplementary/figS7.R,historical_scripts/04_SNV_signature_analysis.R,signature_fits.rds; annotated signature checkpoint,results/figures/FigS7_smoking_signature.png,Group counts and tests calculated at runtime
+S8,supported,scripts/supplementary/figS8.R,historical_scripts/06_pathway_analysis.R,TCRA checkpoint; current KEGG hsa04612,results/figures/FigS8_APM_mutations_and_TCRA.png,Network-dependent KEGG definition
+S9A,supported,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/02_Microbial_analysis.R,microbiome objects; contaminant lists,results/figures/FigS9a_contaminant_abundance.png,Shares Figure 3 preprocessing
+S9B-S9C,manual,,manual/external,,,Alignment/session bundle required
+S10A-S10C,supported,scripts/fig3/fig3ad_s9_s10.R,historical_scripts/13_metagenomic_QCn.R,same-run taxonomy map; cohort microbiomes,results/figures/FigS10a-c_metagenomic_concordance.png,Shares Figure 3 preprocessing
+S11,manual,,manual/external,,,Alignment/session bundle required
+S12,supported,scripts/supplementary/figS12.R,historical_scripts/03_CNV_analysis.R,cnv_agg_batch; pks metadata,results/figures/FigS12_CNV_signatures_by_pks.png,Specimen-level all-site comparison
+S13,supported,scripts/supplementary/figS13.R,historical_scripts/14_mini_validations.R,bracken.biom; HLA-stage checkpoint,results/figures/FigS13_age_by_pks.png,Runtime one-sided Wilcoxon test
+S14A,supported,scripts/supplementary/figS14a.R,historical_scripts/01_Hypermutator_detection.R; historical_scripts/14_mini_validations.R,all_samples.msisensor,results/figures/FigS14a_MSI_rank.png,Declared MSI threshold
+S14B-S14C,manual,,manual/external,,,Source data or manual assets required

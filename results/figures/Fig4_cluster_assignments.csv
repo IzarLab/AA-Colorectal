@@ -1,0 +1,53 @@
+"model_cluster","taxon","is_random","random_fraction","cluster","TN_log_odds","TCR_effect"
+1,"Bacteroides thetaiotaomicron",FALSE,0.125,"Cluster 1",-0.09869710914259,-0.137
+1,"Parabacteroides distasonis",FALSE,0.125,"Cluster 1",-0.463005556399268,-0.168
+1,"Hungatella hathewayi",FALSE,0.125,"Cluster 1",0.213360848434665,-0.018
+1,"Bacteroides caccae",FALSE,0.125,"Cluster 1",-0.301427183225949,-0.225
+1,"Alistipes onderdonkii",FALSE,0.125,"Cluster 1",-0.962866911559429,-0.21
+1,"Flavonifractor plautii",FALSE,0.125,"Cluster 1",-0.322863212124469,-0.152
+1,"Alistipes finegoldii",FALSE,0.125,"Cluster 1",-0.762630526247347,-0.392
+1,"Odoribacter splanchnicus",FALSE,0.125,"Cluster 1",-0.289888971007263,-0.221
+1,"Dysosmobacter welbionis",FALSE,0.125,"Cluster 1",-0.68389244578375,-0.239
+1,"Ruthenibacterium lactatiformans",FALSE,0.125,"Cluster 1",-0.614344807195113,-0.0174
+1,"Enterocloster bolteae",FALSE,0.125,"Cluster 1",0.125443541024028,-0.169
+1,"Bacteroides xylanisolvens",FALSE,0.125,"Cluster 1",-0.40633959545137,-0.216
+1,"Eggerthella lenta",FALSE,0.125,"Cluster 1",-0.715919099291325,0
+1,"Bacteroides ovatus",FALSE,0.125,"Cluster 1",-0.882389017967477,-0.209
+6,"Blautia wexlerae",FALSE,0.125,"Cluster 2",-0.694561642643151,-0.241
+6,"Collinsella aerofaciens",FALSE,0.125,"Cluster 2",-0.840543025138043,-0.154
+6,"Phocaeicola vulgatus",FALSE,0.125,"Cluster 2",-0.515193890734986,-0.168
+6,"Phocaeicola dorei",FALSE,0.125,"Cluster 2",-0.566547792840992,-0.228
+6,"Blautia obeum",FALSE,0.125,"Cluster 2",-0.407205383008721,-0.122
+6,"Bacteroides uniformis",FALSE,0.125,"Cluster 2",-0.266488420945403,-0.136
+6,"Faecalibacterium prausnitzii",FALSE,0.125,"Cluster 2",-0.671963887115255,-0.119
+7,"Prevotella copri",FALSE,0.0833333333333333,"Cluster 3",0.156235752555885,-0.158
+7,"Lachnospira eligens",FALSE,0.0833333333333333,"Cluster 3",-1.42638821356628,-0.187
+7,"Coprococcus catus",FALSE,0.0833333333333333,"Cluster 3",-0.934014967791568,-0.363
+7,"Dorea longicatena",FALSE,0.0833333333333333,"Cluster 3",-0.555850139856269,-0.215
+7,"Faecalibacterium sp. I3-3-89",FALSE,0.0833333333333333,"Cluster 3",-0.664987165342245,-0.0834
+7,"Faecalibacterium duncaniae",FALSE,0.0833333333333333,"Cluster 3",-0.797655991892344,-0.207
+7,"Faecalibacterium sp. IP-1-18",FALSE,0.0833333333333333,"Cluster 3",-0.797655991892344,-0.282
+7,"Simiaoa sunii",FALSE,0.0833333333333333,"Cluster 3",-0.796667984379332,-0.0478
+7,"Faecalibacterium sp. IP-3-29",FALSE,0.0833333333333333,"Cluster 3",-1.10243254467894,-0.221
+7,"Ruminococcus bicirculans",FALSE,0.0833333333333333,"Cluster 3",-0.0476480115448036,-0.38
+7,"Coprococcus comes",FALSE,0.0833333333333333,"Cluster 3",-0.833549508326783,-0.158
+7,"Mediterraneibacter [Ruminococcus] torques",FALSE,0.0833333333333333,"Cluster 3",-0.896768565120972,-0.106
+7,"Subdoligranulum variabile",FALSE,0.0833333333333333,"Cluster 3",-1.26848844335646,-0.403
+7,"Dorea formicigenerans",FALSE,0.0833333333333333,"Cluster 3",-0.699224114391543,-0.166
+7,"Faecalibacterium sp. I2-3-92",FALSE,0.0833333333333333,"Cluster 3",-0.797655991892344,-0.1
+7,"Anaerobutyricum hallii",FALSE,0.0833333333333333,"Cluster 3",-1.12328030301931,-0.229
+7,"Faecalibacterium sp. I4-1-79",FALSE,0.0833333333333333,"Cluster 3",-1.18231139900308,-0.211
+7,"Faecalibacterium sp. HTF-F",FALSE,0.0833333333333333,"Cluster 3",-0.492586529868192,-0.139
+7,"Faecalibacterium sp. I3-3-33",FALSE,0.0833333333333333,"Cluster 3",-0.791703661864681,-0.231
+7,"Roseburia intestinalis",FALSE,0.0833333333333333,"Cluster 3",-0.518147836996569,-0.224
+7,"Faecalibacterium sp. I4-3-84",FALSE,0.0833333333333333,"Cluster 3",-0.905016491912629,-0.259
+7,"Anaerostipes hadrus",FALSE,0.0833333333333333,"Cluster 3",-1.11295057241585,-0.297
+8,"Prevotella intermedia",FALSE,0,"Cluster 4",0.667643552357739,0.211
+8,"Parvimonas micra",FALSE,0,"Cluster 4",1.33121721754211,0.245
+8,"Porphyromonas gingivalis",FALSE,0,"Cluster 4",0.915944142472162,0.122
+8,"Fusobacterium nucleatum",FALSE,0,"Cluster 4",1.51023536833493,0.267
+8,"Selenomonas sputigena",FALSE,0,"Cluster 4",1.23165149751801,0.106
+8,"Fretibacterium fastidiosum",FALSE,0,"Cluster 4",1.13514050790672,0.0174
+8,"Campylobacter rectus",FALSE,0,"Cluster 4",2.35013376501324,0.132
+8,"Campylobacter showae",FALSE,0,"Cluster 4",2.35013376501324,0.164
+8,"Gemella morbillorum",FALSE,0,"Cluster 4",2.0452373042027,0.114

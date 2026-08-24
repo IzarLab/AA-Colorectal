@@ -1,0 +1,3 @@
+"cohort","samples","variants","pearson_r","pearson_p"
+"TCGA COAD/READ EUR, non-MSI/unknown",466,171926,0.871213604940423,0
+"CUIMC colon tumor",175,99977,NA,NA

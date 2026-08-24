@@ -1,0 +1,52 @@
+id,expected_relative_path,role,used_by_scripts,figures,required_for_supported_run,availability,git_policy,notes
+raw_mafs,MAF_files/*.maf,384 per-sample mutation annotation files,01,all downstream,yes,available,ignore_restricted,Historical input directory was MAF_fully_annotated
+clinical_manifest,Tao_clinical.csv,complete sequenced-specimen and patient manifest,01;09,all downstream;1C,yes,available,ignore_restricted,Authoritative initial inclusion table
+late_metadata,metadata_nov2024.xlsx,late supplemental clinical annotation table,01;14;15,downstream,yes,available,ignore_restricted,Contains 322 rows and must not define initial inclusion
+sequencing_batches,batches_novogene.csv,Novogene sequencing batch annotations,01,checkpoint build,yes,available,ignore_restricted,
+pks_reads,all_pks_reads,pks read-group evidence,01,S11;S12;S13,yes,available,ignore_restricted,
+ccf_segments,to_compute_ccf.txt,FACETS segments used for mutation CCF,01,checkpoint build,yes,available,ignore_restricted,
+purity_ploidy,Purity_ploidies.txt,FACETS purity and ploidy,10;01,S2;checkpoint build,yes,available,ignore_restricted,
+tcra_copy_number,all_TCRA_cnvs.txt,TCRA-locus copy number,10;01,S2;checkpoint build,yes,available,ignore_restricted,
+all_copy_number,all_cnvs.txt,CUIMC FACETS segments,03;09;10,1C;S2;S3;S12,yes,available,ignore_restricted,
+cnv_unmatched,cnv_agg_unmatch,unmatched CNV aggregates,03,checkpoint build,yes,available,ignore_restricted,
+cnv_matched,cnv_agg_batch,matched CNV aggregates,03,checkpoint build,yes,available,ignore_restricted,
+msisensor,all_samples.msisensor,per-sample MSIsensor scores,01,S14A,yes,available,ignore_restricted,
+pathology,Hanina_clinical.csv,pathology and tumor-location annotations,01,checkpoint build;3B,yes,available,ignore_restricted,
+location_lookup,Tum_location_equivalence.csv,tumor-location lookup,01,checkpoint build;3B,yes,available,ignore_restricted,
+mapping_counts,mapped_unmapped.txt,mapped and unmapped read counts,01,microbial normalization,yes,available,ignore_restricted,
+smoking_history,CDG-938 Smoking Hx 27JULY23.xlsx,smoking annotation,01,S7,yes,available,ignore_restricted,
+tcra_adjusted,TCRA_adjusted,copy-number-adjusted TCRA fractions,05,checkpoint build,yes,available,ignore_restricted,
+tcra_unadjusted,TCRA_unadjusted,unadjusted TCRA fractions,05,2A;2B;S8,yes,available,ignore_restricted,
+mutpanning,MutPanningGeneTumorPairs.csv,driver-gene reference,06,S8,yes,available,review_reference_license,
+hla_calls,HLA_types/*result*,384 HLA-HD result files,07,S1;checkpoint build,yes,available,ignore_restricted,
+hla_reference_aa,allelefrequencies_data.txt,HLA allele frequencies,07,S1,yes,available,review_reference_license,
+hla_reference_white,allelefrequencies_data_caucasian.txt,HLA allele frequencies,07,S1,yes,available,review_reference_license,
+germline_vcf,merged_384_samples.vcf,384-sample germline VCF,08,1B,yes,available,never_commit,Source filename explicitly states DO NOT PUBLISH
+tcga_ancestry,TCGA_ancestry.csv,TCGA sample ancestry labels,12,S4,yes,available,review_reference_license,
+tcga_cnv,data_cna_hg19.seg,TCGA copy-number segments,09,1C;S3,yes,available,review_reference_license,
+tcga_mc3_coad,TCGA_MC3_cache/COAD_MC3.maf.rds,TCGA COAD MC3 reference MAF,12,S4,yes,available,review_reference_license,
+tcga_mc3_read,TCGA_MC3_cache/READ_MC3.maf.rds,TCGA READ MC3 reference MAF,12,S4,yes,available,review_reference_license,
+bracken_biom,bracken.biom,CUIMC Bracken abundance profile,02;13,3;4;S9;S10;S13,yes,available,ignore_restricted,
+poore_contaminants,Poore_contaminants.csv,published contaminant list,02,S9A,yes,available,review_reference_license,
+dohlman_contaminants,Dohlman_contaminants.txt,published contaminant list,02,S9A,yes,available,review_reference_license,
+acicam_normal,16S_AC-ICAM246_Normal_Colon_OTU_table_and_tax_table.Rdata,AC-ICAM normal 16S counts and taxonomy,02;13,3E,yes,available,review_reference_license,
+acicam_tumor,16S_AC-ICAM246_Tumor_OTU_table_and_tax_table.Rdata,AC-ICAM tumor 16S counts and taxonomy,02;13,3E,yes,available,review_reference_license,
+gold_taxonomy,goldData.xlsx,taxonomy fallback table,13,3E;S10,yes,available,review_reference_license,
+acicam_abundance,41591_2023_2324_MOESM4_ESM_NAT_MEDICINE.xlsx,AC-ICAM abundance workbook,13,3E;S10,yes,available,review_reference_license,
+acicam_metadata,41591_2023_2324_MOESM4_ESM.xlsx,AC-ICAM clinical workbook,13,3E;S10,yes,available,review_reference_license,
+gmrepo_species,species_associated_with_D015179.tsv,GMrepo disease-associated species,02;13,3;4,yes,available,review_reference_license,
+tcga_patient_ancestry,S1 Calls per Patient-Table 1.csv,TCGA ancestry calls,13,3E;S10,yes,available,review_reference_license,
+goms,GOMS.csv,immunotherapy response annotations,13,3E,yes,available,review_reference_license,
+tcga_metagenomic,tcga_metagenomic,serialized TCGA microbial input,02;13,3E;S10,yes,available,review_reference_license,
+sidra_metagenomic,sidra_metagenomic,serialized SIDRA microbial input,02;13,3E;S10,yes,available,review_reference_license,
+taxonomy_db,accessionTaxa.sql,NCBI taxonomy SQLite cache,13,3E;S10,yes,available,ignore_large_cache,
+cellvit_hovernext,cellvit++_hovernext_paper_immune_density_all_samples.csv,immune-density measurements and tested-area fractions,added analysis,2C;2D,yes,available,ignore_restricted,
+immune_density_metadata,immune_density/combined_metadata_CRC_AA.xlsx,restricted sample metadata for upstream CellViT++ and HoVer-NeXt processing,immune-density Python workflow,2C;2D upstream,no,available,ignore_restricted,Reads MSS and MSI sheets; required columns are image_id T_or_N and PatientId
+immune_density_local_samples,immune_density_samples/<sample_id>/,locally supplied whole-slide images CellViT++ cells masks and HoVer-NeXt cell-type tables,immune-density Python workflow,2C;2D upstream,no,user_supplied,ignore_restricted,Upstream workflow assumes these files have already been downloaded
+mif_workbook,Fig 2F-2I.xlsx,mIF patient-level measurements,added analysis,2F;2G;2H;2I,yes,available,ignore_restricted,
+figure1a_asset,Figure/Panel_genomic.svg,historical schematic asset,manual,1A,no,available,review_before_commit,
+mif_images,external/mIF/,source images for manually assembled mIF panel,manual,2E,no,missing,not_available,
+apc_ihc_images,external/APC_IHC/,source histology images,manual,S5,no,missing,not_available,
+igv_assets,external/IGV/,alignment/reference/session bundles,manual,S9B;S9C;S11;S14B;S14C,no,missing,not_available,
+publication_nmf,external/publication_NMF/,publication-era fitted NMF object,04,1F;S6;S7,no,missing,not_available,Fresh seeded NMF is provided instead
+sigma_checkout,external/SigMA/,SigMA source and models,11,appendix,no,missing,not_available,Historical path was /home/cgurjao/SigMA

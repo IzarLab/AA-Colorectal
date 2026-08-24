@@ -1,0 +1,8 @@
+check,status,details
+authoritative_notebook,pass,notebooks/CRC_AA_final_clean_rerun.ipynb is the maintained source
+runtime_historical_sources,pass,No maintained code sources historical_scripts
+fixed_statistical_results,pass,Displayed statistical values are calculated at runtime
+full_rebuild_caches,pass,Analytical caches are rebuilt when REBUILD_CHECKPOINTS is TRUE
+s3b_missing_values,pass,Primary analysis uses complete cases; no all-missing-to-zero imputation
+s4_label_mapping,pass,Six declared gene labels use exact unique Gene keys
+notebook_outputs,pass,Distributed notebook contains no execution outputs

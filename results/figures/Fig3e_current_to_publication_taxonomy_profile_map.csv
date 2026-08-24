@@ -1,0 +1,170 @@
+"current_species","current_genus","publication_species","publication_genus","unique_profile_match"
+"Schaalia cardiffensis","Schaalia","Schaalia cardiffensis","Schaalia",TRUE
+"Schaalia turicensis","Schaalia","Schaalia turicensis","Schaalia",TRUE
+"Bifidobacterium adolescentis","Bifidobacterium","Bifidobacterium adolescentis","Bifidobacterium",TRUE
+"Bifidobacterium bifidum","Bifidobacterium","Bifidobacterium bifidum","Bifidobacterium",TRUE
+"Bifidobacterium longum","Bifidobacterium","Bifidobacterium longum","Bifidobacterium",TRUE
+"Adlercreutzia equolifaciens","Adlercreutzia","Adlercreutzia equolifaciens","Adlercreutzia",TRUE
+"Collinsella aerofaciens","Collinsella","Collinsella aerofaciens","Collinsella",TRUE
+"Collinsella tanakaei","Collinsella","Collinsella tanakaei","Collinsella",TRUE
+"Collinsella unclassified","Collinsella",NA,NA,FALSE
+"Eggerthella lenta","Eggerthella","Eggerthella lenta","Eggerthella",TRUE
+"Eggerthella unclassified","Eggerthella",NA,NA,FALSE
+"Slackia exigua","Slackia","Slackia exigua","Slackia",TRUE
+"Slackia unclassified","Slackia",NA,NA,FALSE
+"Bacteroides caccae","Bacteroides","Bacteroides caccae","Bacteroides",TRUE
+"Bacteroides cellulosilyticus","Bacteroides","Bacteroides cellulosilyticus","Bacteroides",TRUE
+"Bacteroides clarus","Bacteroides","Bacteroides clarus","Bacteroides",TRUE
+"Phocaeicola coprocola","Phocaeicola","Phocaeicola coprocola","Phocaeicola",TRUE
+"Phocaeicola coprophilus","Phocaeicola","Bacteroides coprophilus CAG:333","Bacteroides",TRUE
+"Phocaeicola dorei","Phocaeicola","Phocaeicola dorei","Phocaeicola",TRUE
+"Bacteroides eggerthii","Bacteroides","Bacteroides eggerthii","Bacteroides",TRUE
+"Bacteroides faecis","Bacteroides","Bacteroides faecis","Bacteroides",TRUE
+"Bacteroides finegoldii","Bacteroides","Bacteroides finegoldii","Bacteroides",TRUE
+"Bacteroides fragilis","Bacteroides","Bacteroides fragilis","Bacteroides",TRUE
+"Bacteroides intestinalis","Bacteroides","Bacteroides intestinalis","Bacteroides",TRUE
+"Phocaeicola massiliensis","Phocaeicola","Phocaeicola massiliensis","Phocaeicola",TRUE
+"Bacteroides nordii","Bacteroides","Bacteroides nordii","Bacteroides",TRUE
+"Bacteroides ovatus","Bacteroides","Bacteroides ovatus","Bacteroides",TRUE
+"Phocaeicola plebeius","Phocaeicola","Phocaeicola plebeius","Phocaeicola",TRUE
+"Bacteroides salyersiae","Bacteroides","Bacteroides salyersiae","Bacteroides",TRUE
+"Bacteroides stercoris","Bacteroides","Bacteroides stercoris","Bacteroides",TRUE
+"Bacteroides thetaiotaomicron","Bacteroides","Bacteroides thetaiotaomicron","Bacteroides",TRUE
+"Bacteroides uniformis","Bacteroides","Bacteroides uniformis","Bacteroides",TRUE
+"Phocaeicola vulgatus","Phocaeicola","Phocaeicola vulgatus","Phocaeicola",TRUE
+"Bacteroides xylanisolvens","Bacteroides","Bacteroides xylanisolvens","Bacteroides",TRUE
+"Alistipes communis","Alistipes","Alistipes communis","Alistipes",TRUE
+"Barnesiella intestinihominis","Barnesiella","Barnesiella intestinihominis","Barnesiella",TRUE
+"Coprobacter fastidiosus","Coprobacter","Coprobacter fastidiosus","Coprobacter",TRUE
+"Odoribacter splanchnicus","Odoribacter","Odoribacter splanchnicus","Odoribacter",TRUE
+"Odoribacter unclassified","Odoribacter",NA,NA,FALSE
+"Parabacteroides distasonis","Parabacteroides","Parabacteroides distasonis","Parabacteroides",TRUE
+"Parabacteroides goldsteinii","Parabacteroides","Parabacteroides goldsteinii","Parabacteroides",TRUE
+"Parabacteroides johnsonii","Parabacteroides","Parabacteroides johnsonii","Parabacteroides",TRUE
+"Parabacteroides merdae","Parabacteroides","Parabacteroides merdae","Parabacteroides",TRUE
+"Parabacteroides unclassified","Parabacteroides",NA,NA,FALSE
+"Porphyromonas asaccharolytica","Porphyromonas","Porphyromonas asaccharolytica","Porphyromonas",TRUE
+"Porphyromonas uenonis","Porphyromonas","Porphyromonas uenonis","Porphyromonas",TRUE
+"Alloprevotella tannerae","Alloprevotella","Alloprevotella tannerae","Alloprevotella",TRUE
+"Paraprevotella clara","Paraprevotella","Paraprevotella clara","Paraprevotella",TRUE
+"Paraprevotella unclassified","Paraprevotella",NA,NA,FALSE
+"Segatella copri","Segatella","Prevotella copri","Prevotella",TRUE
+"Prevotella intermedia","Prevotella","Prevotella intermedia","Prevotella",TRUE
+"Prevotella nigrescens","Prevotella","Prevotella nigrescens","Prevotella",TRUE
+"Leyella stercorea","Leyella","Prevotella stercorea","Prevotella",TRUE
+"Alistipes finegoldii","Alistipes","Alistipes finegoldii","Alistipes",TRUE
+"Alistipes indistinctus","Alistipes","Alistipes indistinctus","Alistipes",TRUE
+"Alistipes onderdonkii","Alistipes","Alistipes onderdonkii","Alistipes",TRUE
+"Alistipes putredinis","Alistipes","Alistipes putredinis","Alistipes",TRUE
+"Alistipes shahii","Alistipes","Alistipes shahii","Alistipes",TRUE
+"Alistipes unclassified","Alistipes",NA,NA,FALSE
+"Gemella morbillorum","Gemella","Gemella morbillorum","Gemella",TRUE
+"Granulicatella adiacens","Granulicatella","Granulicatella adiacens","Granulicatella",TRUE
+"Enterococcus faecalis","Enterococcus","Enterococcus faecalis","Enterococcus",TRUE
+"Lactobacillus gasseri","Lactobacillus","Lactobacillus gasseri","Lactobacillus",TRUE
+"Streptococcus anginosus","Streptococcus","Streptococcus anginosus","Streptococcus",TRUE
+"Streptococcus constellatus","Streptococcus","Streptococcus constellatus","Streptococcus",TRUE
+"Streptococcus dysgalactiae","Streptococcus","Streptococcus dysgalactiae","Streptococcus",TRUE
+"Streptococcus mitis","Streptococcus","Streptococcus mitis","Streptococcus",TRUE
+"Streptococcus parasanguinis","Streptococcus","Streptococcus parasanguinis","Streptococcus",TRUE
+"Streptococcus salivarius","Streptococcus","Streptococcus salivarius","Streptococcus",TRUE
+"Streptococcus sanguinis","Streptococcus","Streptococcus sanguinis","Streptococcus",TRUE
+"Streptococcus thermophilus","Streptococcus","Streptococcus thermophilus","Streptococcus",TRUE
+"Streptococcus oralis","Streptococcus","Streptococcus oralis","Streptococcus",TRUE
+"Enterocloster asparagiformis","Enterocloster","Enterocloster asparagiformis","Enterocloster",TRUE
+"Enterocloster bolteae","Enterocloster","Enterocloster bolteae","Enterocloster",TRUE
+"Enterocloster citroniae","Enterocloster","Enterocloster citroniae","Enterocloster",TRUE
+"Enterocloster clostridioformis","Enterocloster","Enterocloster clostridioformis","Enterocloster",TRUE
+"Hungatella hathewayi","Hungatella","Hungatella hathewayi","Hungatella",TRUE
+"[Clostridium] leptum","Clostridium","[Clostridium] leptum","Clostridium",TRUE
+"Faecalimonas nexilis","Faecalimonas","[Clostridium] nexile","Tyzzerella",TRUE
+"Clostridium perfringens","Clostridium","Clostridium perfringens","Clostridium",TRUE
+"[Clostridium] symbiosum","Otoolea","[Clostridium] symbiosum","Lachnoclostridium",TRUE
+"Anaerococcus obesiensis","Anaerococcus","Anaerococcus obesiensis","Anaerococcus",TRUE
+"Anaerococcus vaginalis","Anaerococcus","Anaerococcus vaginalis","Anaerococcus",TRUE
+"Parvimonas micra","Parvimonas","Parvimonas micra","Parvimonas",TRUE
+"Parvimonas unclassified","Parvimonas",NA,NA,FALSE
+"Clostridiales bacterium 1_7_47FAA","Clostridiales noname","Clostridiales bacterium 1_7_47FAA","Clostridiales noname",TRUE
+"Flavonifractor plautii","Flavonifractor","Flavonifractor plautii","Flavonifractor",TRUE
+"Lachnospira eligens","Lachnospira","Lachnospira eligens","Lachnospira",TRUE
+"Anaerobutyricum hallii","Anaerobutyricum","Anaerobutyricum hallii","Anaerobutyricum",TRUE
+"Eubacterium ramulus","Eubacterium","Eubacterium ramulus","Eubacterium",TRUE
+"Agathobacter rectalis","Agathobacter","[Eubacterium] rectale","Eubacterium",TRUE
+"[Eubacterium] siraeum","Eubacterium","[Eubacterium] siraeum","Eubacterium",TRUE
+"Eubacterium ventriosum","Eubacterium","Eubacterium ventriosum","Eubacterium",TRUE
+"Anaerostipes hadrus","Anaerostipes","Anaerostipes hadrus","Anaerostipes",TRUE
+"Mediterraneibacter gnavus","Mediterraneibacter","[Ruminococcus] gnavus","Mediterraneibacter",TRUE
+"Blautia obeum","Blautia","Blautia obeum","Blautia",TRUE
+"Mediterraneibacter torques","Mediterraneibacter","[Ruminococcus] torques","Mediterraneibacter",TRUE
+"Eshraghiella crossota","Eshraghiella","Butyrivibrio crossotus","Butyrivibrio",TRUE
+"Pseudocoprococcus catus","Pseudocoprococcus","Coprococcus catus","Coprococcus",TRUE
+"Allocoprococcus comes","Allocoprococcus","Coprococcus comes","Coprococcus",TRUE
+"Dorea formicigenerans","Dorea","Dorea formicigenerans","Dorea",TRUE
+"Dorea longicatena","Dorea","Dorea longicatena","Dorea",TRUE
+"Dorea unclassified","Dorea",NA,NA,FALSE
+"Lachnospiraceae bacterium 1_1_57FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 1_1_57FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 1 4 56FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 1 4 56FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 2_1_58FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 2_1_58FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 3_1_46FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 3_1_46FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 3_1_57FAA_CT1","Lachnospiraceae noname","Lachnospiraceae bacterium 3_1_57FAA_CT1","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 5_1_63FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 5_1_63FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 7_1_58FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 7_1_58FAA","Lachnospiraceae noname",TRUE
+"Lachnospiraceae bacterium 8_1_57FAA","Lachnospiraceae noname","Lachnospiraceae bacterium 8_1_57FAA","Lachnospiraceae noname",TRUE
+"Roseburia hominis","Roseburia","Roseburia hominis","Roseburia",TRUE
+"Roseburia intestinalis","Roseburia","Roseburia intestinalis","Roseburia",TRUE
+"Roseburia inulinivorans","Roseburia","Roseburia inulinivorans","Roseburia",TRUE
+"Roseburia unclassified","Roseburia",NA,NA,FALSE
+"Oscillibacter unclassified","Oscillibacter",NA,NA,FALSE
+"Intestinibacter bartlettii","Intestinibacter","Intestinibacter bartlettii","Intestinibacter",TRUE
+"Peptostreptococcaceae noname unclassified","Peptostreptococcaceae noname",NA,NA,FALSE
+"Peptostreptococcus anaerobius","Peptostreptococcus","Peptostreptococcus anaerobius","Peptostreptococcus",TRUE
+"Peptostreptococcus stomatis","Peptostreptococcus","Peptostreptococcus stomatis","Peptostreptococcus",TRUE
+"Peptostreptococcus unclassified","Peptostreptococcus",NA,NA,FALSE
+"Anaerotruncus colihominis","Anaerotruncus","Anaerotruncus colihominis","Anaerotruncus",TRUE
+"Faecalibacterium prausnitzii","Faecalibacterium","Faecalibacterium prausnitzii","Faecalibacterium",TRUE
+"Ruminococcaceae bacterium D16","Ruminococcaceae noname","Ruminococcaceae bacterium D16","Ruminococcaceae noname",TRUE
+"Ruminococcus bromii","Ruminococcus","Ruminococcus bromii","Ruminococcus",TRUE
+"[Ruminococcus] lactaris","Mediterraneibacter","[Ruminococcus] lactaris","Mediterraneibacter",TRUE
+"Subdoligranulum unclassified","Subdoligranulum",NA,NA,FALSE
+"Catenibacterium mitsuokai","Catenibacterium","Catenibacterium mitsuokai","Catenibacterium",TRUE
+"Coprobacillus unclassified","Coprobacillus",NA,NA,FALSE
+"[Clostridium] innocuum","Clostridium","[Clostridium] innocuum","Thomasclavelia",TRUE
+"Thomasclavelia ramosa","Thomasclavelia","Thomasclavelia ramosa","Thomasclavelia",TRUE
+"Erysipelotrichaceae bacterium 6_1_45","Erysipelotrichaceae noname","Erysipelotrichaceae bacterium 6_1_45","Erysipelotrichaceae noname",TRUE
+"Holdemanella biformis","Holdemanella","Holdemanella biformis","Holdemanella",TRUE
+"Faecalitalea cylindroides","Faecalitalea","Faecalitalea cylindroides","Faecalitalea",TRUE
+"Amedibacillus dolichus","Amedibacillus","Amedibacillus dolichus","Amedibacillus",TRUE
+"Solobacterium moorei","Solobacterium","Solobacterium moorei","Solobacterium",TRUE
+"Phascolarctobacterium succinatutens","Phascolarctobacterium","Phascolarctobacterium succinatutens","Phascolarctobacterium",TRUE
+"Dialister invisus","Dialister","Dialister invisus","Dialister",TRUE
+"Mitsuokella multacida","Mitsuokella","Mitsuokella multacida","Mitsuokella",TRUE
+"Mitsuokella unclassified","Mitsuokella",NA,NA,FALSE
+"Selenomonas sputigena","Selenomonas","Selenomonas sputigena","Selenomonas",TRUE
+"Veillonella atypica","Veillonella","Veillonella atypica","Veillonella",TRUE
+"Veillonella parvula","Veillonella","Veillonella parvula","Veillonella",TRUE
+"Veillonella unclassified","Veillonella",NA,NA,FALSE
+"Fusobacterium gonidiaformans","Fusobacterium","Fusobacterium gonidiaformans","Fusobacterium",TRUE
+"Fusobacterium nucleatum","Fusobacterium","Fusobacterium nucleatum","Fusobacterium",TRUE
+"Fusobacterium periodonticum","Fusobacterium","Fusobacterium periodonticum","Fusobacterium",TRUE
+"Leptotrichia unclassified","Leptotrichia",NA,NA,FALSE
+"Leptotrichia wadei","Leptotrichia","Leptotrichia wadei","Leptotrichia",TRUE
+"Burkholderiales bacterium 1_1_47","Burkholderiales noname","Burkholderiales bacterium 1_1_47","Burkholderiales noname",TRUE
+"Candidatus Zinderia insecticola","Candidatus Zinderia","Candidatus Zinderia insecticola","Candidatus Zinderia",TRUE
+"Sutterella wadsworthensis","Sutterella","Sutterella wadsworthensis","Sutterella",TRUE
+"Eikenella corrodens","Eikenella","Eikenella corrodens","Eikenella",TRUE
+"Bilophila unclassified","Bilophila",NA,NA,FALSE
+"Bilophila wadsworthia","Bilophila","Bilophila wadsworthia","Bilophila",TRUE
+"Desulfovibrio piger","Desulfovibrio","Desulfovibrio piger","Desulfovibrio",TRUE
+"Campylobacter gracilis","Campylobacter","Campylobacter gracilis","Campylobacter",TRUE
+"Campylobacter showae","Campylobacter","Campylobacter showae","Campylobacter",TRUE
+"Campylobacter ureolyticus","Campylobacter","Campylobacter ureolyticus","Campylobacter",TRUE
+"Escherichia coli","Escherichia","Escherichia coli","Escherichia",TRUE
+"Escherichia unclassified","Escherichia",NA,NA,FALSE
+"Klebsiella oxytoca","Klebsiella","Klebsiella oxytoca","Klebsiella",TRUE
+"Klebsiella pneumoniae","Klebsiella","Klebsiella pneumoniae","Klebsiella",TRUE
+"Klebsiella unclassified","Klebsiella",NA,NA,FALSE
+"Halomonas unclassified","Halomonas",NA,NA,FALSE
+"Haemophilus influenzae","Haemophilus","Haemophilus influenzae","Haemophilus",TRUE
+"Haemophilus parainfluenzae","Haemophilus","Haemophilus parainfluenzae","Haemophilus",TRUE
+"Treponema socranskii","Treponema","Treponema socranskii","Treponema",TRUE
+"Akkermansia muciniphila","Akkermansia","Akkermansia muciniphila","Akkermansia",TRUE

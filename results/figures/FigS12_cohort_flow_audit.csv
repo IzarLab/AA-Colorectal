@@ -1,0 +1,7 @@
+"stage","n_segments","n_samples"
+"raw cnv_agg_batch",5663,194
+"profiles after probes > 20",4776,193
+"signatures computed",NA,112
+"metadata and pks matched",NA,108
+"pks absent",NA,99
+"pks present",NA,9

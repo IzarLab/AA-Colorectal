@@ -1,0 +1,11 @@
+"current_species","current_genus","publication_species","publication_genus","unique_profile_match"
+"Phocaeicola coprophilus","Phocaeicola","Bacteroides coprophilus CAG:333","Bacteroides",TRUE
+"Segatella copri","Segatella","Prevotella copri","Prevotella",TRUE
+"Leyella stercorea","Leyella","Prevotella stercorea","Prevotella",TRUE
+"Faecalimonas nexilis","Faecalimonas","[Clostridium] nexile","Tyzzerella",TRUE
+"Agathobacter rectalis","Agathobacter","[Eubacterium] rectale","Eubacterium",TRUE
+"Mediterraneibacter gnavus","Mediterraneibacter","[Ruminococcus] gnavus","Mediterraneibacter",TRUE
+"Mediterraneibacter torques","Mediterraneibacter","[Ruminococcus] torques","Mediterraneibacter",TRUE
+"Eshraghiella crossota","Eshraghiella","Butyrivibrio crossotus","Butyrivibrio",TRUE
+"Pseudocoprococcus catus","Pseudocoprococcus","Coprococcus catus","Coprococcus",TRUE
+"Allocoprococcus comes","Allocoprococcus","Coprococcus comes","Coprococcus",TRUE

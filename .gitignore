@@ -1,0 +1,22 @@
+# Raw study data are external and must not be committed.
+data/raw/
+# Large generated checkpoints and caches.
+data/checkpoints/*
+!data/checkpoints/.gitkeep
+!data/checkpoints/microbial_cache/
+data/checkpoints/microbial_cache/*
+!data/checkpoints/microbial_cache/.gitkeep
+# Runtime logs and generated row-level tables.
+logs/*
+!logs/.gitkeep
+results/tables/*
+!results/tables/.gitkeep
+results/immune_density/
+.ipynb_checkpoints/
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+
+# Accidental base-R graphics output.
+Rplots.pdf
