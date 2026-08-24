@@ -1,4 +1,4 @@
-"sample","in_methods_162_roster","matched_source_name","random_source_name","has_matched_profile","has_random_profile","complete_profile_pair","exclusion_reason"
+"sample","in_paired_tumor_roster","matched_source_name","random_source_name","has_matched_profile","has_random_profile","complete_profile_pair","exclusion_reason"
 "T050014882T",TRUE,"T050014882T","T050014882T.random.match",TRUE,TRUE,TRUE,NA
 "T050015372T",TRUE,"T050015372T","T050015372T.random.match",TRUE,TRUE,TRUE,NA
 "T050024628T",TRUE,"T050024628T","T050024628T.random.match",TRUE,TRUE,TRUE,NA

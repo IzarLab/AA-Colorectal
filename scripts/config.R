@@ -11,7 +11,9 @@
 # This maintained script is extracted from the final notebook. Update the
 # notebook first if analytical logic changes, then run sync_from_notebook.py.
 
-# Set CRC_INPUT_ROOT and CRC_CHECKPOINT_ROOT when data are stored outside the repository.
+# External study data live in a sibling data-storage directory by default.
+# CRC_DATA_STORAGE_ROOT relocates the complete bundle; CRC_INPUT_ROOT and
+# CRC_CHECKPOINT_ROOT can override its raw/ and checkpoints/ directories.
 find_run_root <- function(start = getwd()) {
   current <- normalizePath(start, mustWork = TRUE)
   repeat {
@@ -29,17 +31,34 @@ find_run_root <- function(start = getwd()) {
 PROJECT_ROOT <- Sys.getenv("CRC_RUN_ROOT", unset = "")
 if (!nzchar(PROJECT_ROOT)) PROJECT_ROOT <- find_run_root()
 PROJECT_ROOT <- normalizePath(PROJECT_ROOT, mustWork = TRUE)
-DEFAULT_INPUT_ROOT <- file.path(PROJECT_ROOT, "data", "raw")
-INPUT_ROOT <- Sys.getenv("CRC_INPUT_ROOT", unset = DEFAULT_INPUT_ROOT)
+
+DEFAULT_DATA_STORAGE_ROOT <- file.path(
+  dirname(PROJECT_ROOT), "CRC_AA_final_clean_rerun_external_data"
+)
+DATA_STORAGE_ROOT <- Sys.getenv(
+  "CRC_DATA_STORAGE_ROOT", unset = DEFAULT_DATA_STORAGE_ROOT
+)
+if (!dir.exists(DATA_STORAGE_ROOT)) {
+  stop(
+    "Data-storage directory not found: ", DATA_STORAGE_ROOT,
+    ". Set CRC_DATA_STORAGE_ROOT to the directory containing raw/ and checkpoints/."
+  )
+}
+DATA_STORAGE_ROOT <- normalizePath(DATA_STORAGE_ROOT, mustWork = TRUE)
+
+INPUT_ROOT <- Sys.getenv(
+  "CRC_INPUT_ROOT", unset = file.path(DATA_STORAGE_ROOT, "raw")
+)
 if (!dir.exists(INPUT_ROOT)) {
   stop(
     "Input directory not found: ", INPUT_ROOT,
-    ". Create data/raw or set CRC_INPUT_ROOT to the restricted input bundle."
+    ". Place the input bundle under the data-storage raw/ directory or set CRC_INPUT_ROOT."
   )
 }
 INPUT_ROOT <- normalizePath(INPUT_ROOT, mustWork = TRUE)
+
 CHECKPOINT_ROOT <- Sys.getenv(
-  "CRC_CHECKPOINT_ROOT", unset = file.path(PROJECT_ROOT, "data", "checkpoints")
+  "CRC_CHECKPOINT_ROOT", unset = file.path(DATA_STORAGE_ROOT, "checkpoints")
 )
 OUTPUT_ROOT <- file.path(PROJECT_ROOT, "results", "figures")
 TABLE_ROOT <- file.path(PROJECT_ROOT, "results", "tables")
@@ -49,9 +68,14 @@ LOG_ROOT <- file.path(PROJECT_ROOT, "logs")
 for (path in c(CHECKPOINT_ROOT, OUTPUT_ROOT, TABLE_ROOT, CACHE_ROOT, LOG_ROOT)) {
   dir.create(path, recursive = TRUE, showWarnings = FALSE)
 }
+CHECKPOINT_ROOT <- normalizePath(CHECKPOINT_ROOT, mustWork = TRUE)
+
 Sys.setenv(
-  CRC_REPO_ROOT = PROJECT_ROOT, CRC_INPUT_ROOT = INPUT_ROOT,
-  CRC_CHECKPOINT_ROOT = CHECKPOINT_ROOT, CRC_OUTPUT_ROOT = OUTPUT_ROOT,
+  CRC_REPO_ROOT = PROJECT_ROOT,
+  CRC_DATA_STORAGE_ROOT = DATA_STORAGE_ROOT,
+  CRC_INPUT_ROOT = INPUT_ROOT,
+  CRC_CHECKPOINT_ROOT = CHECKPOINT_ROOT,
+  CRC_OUTPUT_ROOT = OUTPUT_ROOT,
   CRC_CACHE_ROOT = CACHE_ROOT
 )
 
@@ -81,7 +105,15 @@ display_cell_outputs <- function(files) {
 }
 
 cat(
-  "Execution: full rebuild\nInput root:", INPUT_ROOT,
-  "\nClean run root:", PROJECT_ROOT,
-  "\nNetwork enabled:", ALLOW_NETWORK, "\n"
+  "Execution: full rebuild
+Clean run root:", PROJECT_ROOT,
+  "
+Data-storage root:", DATA_STORAGE_ROOT,
+  "
+Input root:", INPUT_ROOT,
+  "
+Checkpoint root:", CHECKPOINT_ROOT,
+  "
+Network enabled:", ALLOW_NETWORK, "
+"
 )

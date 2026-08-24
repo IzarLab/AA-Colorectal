@@ -23,46 +23,53 @@ if (!exists("save_gg", inherits = TRUE)) {
   source(file.path(PROJECT_ROOT, "scripts", "common.R"))
 }
 
-if(isTRUE(RUN_INPUT_CHECK)){
-  
+if (isTRUE(get0("RUN_INPUT_CHECK", ifnotfound = TRUE, inherits = TRUE))) {
+
   # Purpose:
   #   Check the repository input manifest before running the workflow.
+  #   The get0() guard makes this validation cell safe to run independently;
+  #   input checking defaults to enabled when the configuration cell was skipped.
   #
   # Required files (default local paths):
   # - <repo>/data/input_manifest.csv: input IDs, expected relative paths,
   #   supported-run requirements, consuming scripts, and associated figures.
-  # - Manifest entries resolve under <repo>/data/raw or <repo>/data/checkpoints.
+  # - Manifest entries resolve under <data-storage>/raw or
+  #   <data-storage>/checkpoints.
   #
   # Path configuration:
   # - CRC_REPO_ROOT overrides <repo>; otherwise the current directory is used.
-  # - CRC_INPUT_ROOT overrides <repo>/data/raw.
-  # - CRC_CHECKPOINT_ROOT overrides <repo>/data/checkpoints.
+  # - CRC_DATA_STORAGE_ROOT overrides the sibling external-data directory.
+  # - CRC_INPUT_ROOT and CRC_CHECKPOINT_ROOT override its two subdirectories.
   #
   # Outputs:
   # - Prints a concise availability summary; creates no files.
-  # - Exits with status 2 when a required supported-run input is missing.
-  
+  # - Stops with an error when a required supported-run input is missing.
+
   repo_root <- Sys.getenv("CRC_REPO_ROOT", unset = normalizePath(getwd()))
+  data_storage_root <- Sys.getenv(
+    "CRC_DATA_STORAGE_ROOT",
+    unset = file.path(dirname(repo_root), "CRC_AA_final_clean_rerun_external_data")
+  )
   input_root <- Sys.getenv(
-    "CRC_INPUT_ROOT", unset = file.path(repo_root, "data", "raw")
+    "CRC_INPUT_ROOT", unset = file.path(data_storage_root, "raw")
   )
   checkpoint_root <- Sys.getenv(
-    "CRC_CHECKPOINT_ROOT", unset = file.path(repo_root, "data", "checkpoints")
+    "CRC_CHECKPOINT_ROOT", unset = file.path(data_storage_root, "checkpoints")
   )
-  
+
   manifest <- read.csv(
     file.path(repo_root, "data", "input_manifest.csv"),
     check.names = FALSE,
     stringsAsFactors = FALSE
   )
-  
+
   resolve_path <- function(path) {
     if (startsWith(path, "checkpoints/")) {
       return(file.path(checkpoint_root, sub("^checkpoints/", "", path)))
     }
     file.path(input_root, path)
   }
-  
+
   exists_local <- function(path) {
     candidate <- resolve_path(path)
     if (grepl("[*?[]", candidate)) {
@@ -70,30 +77,40 @@ if(isTRUE(RUN_INPUT_CHECK)){
     }
     file.exists(candidate)
   }
-  
+
   manifest$resolved_path <- vapply(
     manifest$expected_relative_path, resolve_path, character(1)
   )
   manifest$available_here <- vapply(
     manifest$expected_relative_path, exists_local, logical(1)
   )
-  
+
   missing <- manifest[
     manifest$required_for_supported_run == "yes" & !manifest$available_here,
   ]
   cat(
-    "\nRequired inputs found:",
+    "
+Data-storage root:", data_storage_root,
+    "
+Input root:", input_root,
+    "
+Checkpoint root:", checkpoint_root,
+    "
+Required inputs found:",
     sum(manifest$required_for_supported_run == "yes" & manifest$available_here),
     "/",
     sum(manifest$required_for_supported_run == "yes"),
-    "\n"
+    "
+"
   )
   if (nrow(missing)) {
-    cat("\nMissing required inputs:\n")
+    cat("
+Missing required inputs:
+")
     print(missing[, c("id", "resolved_path", "used_by_scripts", "figures")],
           row.names = FALSE)
-    quit(status = 2L)
+    stop("Input validation failed: required files are missing.", call. = FALSE)
   }
-}else{
+} else {
   message("Skipped scripts/workflow/00_validate_inputs.R: RUN_INPUT_CHECK is FALSE")
 }

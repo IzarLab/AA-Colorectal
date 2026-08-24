@@ -6,12 +6,6 @@ used for Figure 2C-D. It is intentionally separate from the R notebook: the
 notebook starts from the completed aggregate CSV and does not rerun whole-slide
 image processing.
 
-The CSV produced by the recorded image-analysis run and the copy used by the
-notebook have the same SHA-256 checksum:
-
-```text
-8deb56cce66aeb6c112f428255de9a648c40fe8d78df184056830168a2fa2c01
-```
 
 This repository assumes that users have already downloaded the whole-slide
 images, CellViT++ results, masks, and—when requested—HoVer-NeXt results. It
