@@ -194,7 +194,7 @@ The files under [`historical_scripts/`](historical_scripts/) are unchanged copie
 
 The maintained notebook and `scripts/` tree are a portable, documented reimplementation and organization of that historical analysis. Numerical or graphical discrepancies can arise from stochastic algorithms, software versions, live reference databases, taxonomy changes, incomplete provenance, or errors and ambiguities in either implementation. The maintained workflow calculates values from its configured inputs and does not insert numerical results copied from an earlier figure.
 
-The first study version used publication-era NMF signature fits; stochastic fitting and software-version changes mean that the maintained workflow may not reproduce those NMF values exactly.
+The first study version used submission-era NMF signature fits; stochastic fitting and software-version changes mean that the maintained workflow may not reproduce those NMF values exactly.
 
 For determining exactly what the first-version analysis code specified, `historical_scripts/` is the authoritative historical record. For executing the organized repository workflow, the final notebook is the authoritative maintained source.
 
