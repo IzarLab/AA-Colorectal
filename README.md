@@ -200,11 +200,8 @@ For determining exactly what the first-version analysis code specified, `histori
 
 ## Notes
 
-- Analytical caches are recomputed during the notebook's full rebuild.
-- Reference download caches may be reused when they represent external inputs rather than calculated study results.
-- Presentation parameters such as colors, dimensions, declared gene panels, and annotation eligibility rules do not replace calculated statistical values.
-- Panels requiring unavailable manual images or alignment review should be documented rather than inferred.
+
 
 ## Citation
 
-Add the final article citation and DOI before public release. Cite the associated article when using this workflow, and cite the repository version when reporting the maintained reproduction.
+
