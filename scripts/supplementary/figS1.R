@@ -136,13 +136,14 @@ if (isTRUE(RUN_SUPPLEMENTARY)) {
         )
         rho <- unname(correlation$estimate)
         p_value <- correlation$p.value
+        # Plotmath renders Spearman rho consistently in PNG and vector PDF.
         correlation_label <- paste0(
-          "R = ", formatC(rho, format = "f", digits = 1),
-          ", p ", format.pval(
+          "rho == ", formatC(rho, format = "f", digits = 1),
+          " * ', p ", format.pval(
             p_value,
             digits = 2,
             eps = .Machine$double.eps
-          )
+          ), "'"
         )
   
         ggplot(data, aes(Frequency, CUIMC, label = Allele)) +
@@ -154,7 +155,8 @@ if (isTRUE(RUN_SUPPLEMENTARY)) {
           ) +
           annotate(
             "text", x = min(data$Frequency), y = max(data$CUIMC),
-            label = correlation_label, hjust = 0, vjust = 1, size = 4.3
+            label = correlation_label, parse = TRUE,
+            hjust = 0, vjust = 1, size = 4.3
           ) +
           scale_x_log10(
             labels = half_decade_labels,
