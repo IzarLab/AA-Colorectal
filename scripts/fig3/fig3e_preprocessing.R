@@ -36,9 +36,9 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   # - <repo>/data/raw/goldData.xlsx
   #   Taxonomy fallback table; sheet 4 supplies organism names and NCBI taxids.
   # - <repo>/data/raw/41591_2023_2324_MOESM4_ESM_NAT_MEDICINE.xlsx
-  #   AC-ICAM/SIDRA full-taxonomy abundance table, sheet 17.1_Full_taxonomy.
+  #   AC-ICAM full-taxonomy abundance table, sheet 17.1_Full_taxonomy.
   # - <repo>/data/raw/41591_2023_2324_MOESM4_ESM.xlsx
-  #   AC-ICAM/SIDRA clinical metadata from sheets 3, 4, 10, and 18.
+  #   AC-ICAM clinical metadata from sheets 3, 4, 10, and 18.
   # - <repo>/data/raw/tcga_metagenomic
   # - <repo>/data/raw/sidra_metagenomic
   #   Delivered serialized comparison microbiomes and their taxonomy snapshot.
@@ -61,7 +61,7 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   # - <results>/clean13_cuimc_metagenomic.rds (used by Figure S10)
   #
   # Local compatibility changes use current mia/taxonomizr APIs and explicitly
-  # resolve tcga_ea as CUIMC and tcga_aa as SIDRA/AC-ICAM.
+  # resolve tcga_ea as CUIMC and tcga_aa as AC-ICAM.
   
   suppressPackageStartupMessages({
     library(phyloseq)
@@ -233,7 +233,7 @@ if(isTRUE(RUN_MAIN_FIGURES)){
     se
   }
   
-  # SIDRA/AC-ICAM rebuild copied from clean script 13.
+  # AC-ICAM rebuild copied from clean script 13.
   # `importMetaPhlAn()` was renamed to `loadFromMetaphlan()` in the installed
   # mia release; the latter is the package current MetaPhlAn importer.
   importMetaPhlAn <- mia::loadFromMetaphlan
@@ -488,7 +488,7 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   ))
   
   # The clean snapshot uses stale names here. Surrounding labels and the paper
-  # resolve them unambiguously: tcga_ea is CUIMC and tcga_aa is SIDRA/AC-ICAM.
+  # resolve them unambiguously: tcga_ea is CUIMC and tcga_aa is AC-ICAM.
   tcga_ea <- cuimc
   tcga_aa <- sidra
   

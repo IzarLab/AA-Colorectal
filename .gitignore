@@ -1,5 +1,7 @@
 # Raw study data are external and must not be committed.
 data/raw/
+# Collaborator review reports are stored outside the public repository.
+/reports/
 # Large generated checkpoints and caches.
 data/checkpoints/*
 !data/checkpoints/.gitkeep

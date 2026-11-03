@@ -66,8 +66,8 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   # - <results>/FigS9a_contaminant_abundance.{png,pdf}
   # - <results>/FigS10a-c_metagenomic_concordance.{png,pdf}
   # - <results>/FigS10a_CUIMC_vs_TCGA.{png,pdf}
-  # - <results>/FigS10b_CUIMC_vs_SIDRA.{png,pdf}
-  # - <results>/FigS10c_SIDRA_vs_TCGA.{png,pdf}
+  # - <results>/FigS10b_CUIMC_vs_AC_ICAM.{png,pdf}
+  # - <results>/FigS10c_AC_ICAM_vs_TCGA.{png,pdf}
   # - <results>/FigS10a-c_metagenomic_concordance_data.csv
   #   All prevalence coordinates plus the declared deterministic label set.
   # - <results>/FigS10_taxonomy_reconciliation.csv
@@ -935,7 +935,7 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   # Taxonomy correction for panels A and B
   # ---------------------------------------
   # Current NCBI names can differ from names stored in the delivered serialized
-  # archived workflow TCGA and SIDRA checkpoints. Figure 3E derives a row map by
+  # archived workflow TCGA and AC-ICAM checkpoints. Figure 3E derives a row map by
   # matching each current and delivered taxon's complete binary
   # presence/absence profile. Only unique profiles are accepted. We use that
   # same map here and normalize *all* three cohort objects before calculating
@@ -1043,7 +1043,7 @@ if(isTRUE(RUN_MAIN_FIGURES)){
   )
   p_s10b <- compare_tse_local(
     cuimc_s10, sidra_s10_publication,
-    "AA-CUIMC prevalence", "SIDRA prevalence", "B",
+    "AA-CUIMC prevalence", "AC-ICAM prevalence", "B",
     label_taxa = s10_label_taxa$B,
     label_size = 1.70
   )
@@ -1093,11 +1093,11 @@ if(isTRUE(RUN_MAIN_FIGURES)){
     FIGS10_PANEL_WIDTH_IN, FIGS10_PANEL_HEIGHT_IN
   )
   save_plot(
-    p_s10b, "FigS10b_CUIMC_vs_SIDRA.png",
+    p_s10b, "FigS10b_CUIMC_vs_AC_ICAM.png",
     FIGS10_PANEL_WIDTH_IN, FIGS10_PANEL_HEIGHT_IN
   )
   save_plot(
-    p_s10c, "FigS10c_SIDRA_vs_TCGA.png",
+    p_s10c, "FigS10c_AC_ICAM_vs_TCGA.png",
     FIGS10_PANEL_WIDTH_IN, FIGS10_PANEL_HEIGHT_IN
   )
   
