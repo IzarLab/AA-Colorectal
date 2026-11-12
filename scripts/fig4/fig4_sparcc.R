@@ -278,6 +278,8 @@ if(isTRUE(RUN_MAIN_FIGURES&&RUN_HEAVY_FIGURES)){
   tn_odds[is.infinite(tn_odds)] <- max(finite_odds, na.rm = TRUE)
   tn_log_odds <- log(tn_odds)
   
+  # wilcoxonRG compares absence (0) with presence (1). Positive effects
+  # therefore indicate lower TCRA-derived T-cell estimates with species present.
   tcr <- suppressWarnings(as.numeric(metadata$TCRA))
   tcr_effect <- vapply(seq_len(nrow(presence)), function(i) {
     keep <- is.finite(tcr)
@@ -602,15 +604,40 @@ if(isTRUE(RUN_MAIN_FIGURES&&RUN_HEAVY_FIGURES)){
     bottom_row <- i == length(cluster_levels)
     left <- mirrored_density(
       "TCR_effect", cluster_name, cluster_colors[[cluster_name]], tcr_range,
-      if (bottom_row) "T-cell infiltration\n(log effect size,\nWilcoxon test)" else NULL
+      if (bottom_row) "T-cell association\n(rank-biserial\neffect size)" else NULL
     )
     right <- mirrored_density(
       "TN_log_odds", cluster_name, cluster_colors[[cluster_name]], tn_range,
-      if (bottom_row) "Tumor/Normal\n(log effect size,\nFisher test)" else NULL
+      if (bottom_row) "Tumour/normal\n(log odds ratio)" else NULL
     )
     left + right + plot_layout(ncol = 2)
   })
-  figure4b <- wrap_plots(ridge_rows, ncol = 1)
+  # Direction labels describe the association when a species is present.
+  # Cluster-comparison p-values are from the two-sided Wilcoxon rank-sum tests
+  # above; per-species test names are not axis labels.
+  direction_key <- function(left_label, right_label) {
+    ggplot() +
+      annotate(
+        "segment", x = 0.03, xend = 0.97, y = 0.78, yend = 0.78,
+        arrow = grid::arrow(ends = "both", type = "closed",
+                            length = grid::unit(0.9, "mm")),
+        linewidth = 0.25
+      ) +
+      annotate(
+        "text", x = c(0.03, 0.97), y = 0.23, hjust = c(0, 1),
+        label = c(left_label, right_label), size = 1.8
+      ) +
+      coord_cartesian(xlim = c(0, 1), ylim = c(0, 1),
+                      expand = FALSE, clip = "off") +
+      theme_void() +
+      theme(plot.margin = margin(0, 3, 0, 3))
+  }
+  direction_row <- direction_key("Enrichment", "Depletion") +
+    direction_key("Depletion", "Enrichment") + plot_layout(ncol = 2)
+  figure4b <- wrap_plots(
+    c(ridge_rows, list(direction_row)), ncol = 1,
+    heights = c(rep(1, length(cluster_levels)), 0.20)
+  )
   figure4b_tagged <- figure4b +
     plot_annotation(tag_levels = list("b")) &
     theme(plot.tag = element_text(face = "bold", size = 22))
@@ -647,3 +674,11 @@ if(isTRUE(RUN_MAIN_FIGURES&&RUN_HEAVY_FIGURES)){
 
 # Embed this cell's canonical output(s) directly below the generating code.
 display_cell_outputs(c("Fig4_SparCC_clusters.png"))
+
+# P-value display note: the initial submission version uses ggpubr::geom_pwc(), which
+# calls rstatix and rounds test p-values to three significant digits.
+# With the same Wilcoxon settings used here (exact = FALSE, correct = TRUE),
+# further decimal rounding to two significant digits gives
+# 0.5745889 -> 0.575 -> 0.58 for Cluster 1's tumour/normal comparison.
+# The other seven displayed p-values are unchanged. This can reproduce
+# the original 0.58 label.

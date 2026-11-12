@@ -184,6 +184,24 @@ if(isTRUE(RUN_SUPPLEMENTARY)){
   )
   
   cor_label <- format_cor_label(cor_test)
+
+  # Label the retained outliers annotated in the archived Figure S3B.
+  # The archived chr6:6e6-7e6 label corresponds to the chr16:6e6-7e6
+  # outlier in the current data, confirmed directly against both segment files.
+  # chr15:20e6-22e6 is omitted because TCGA has no measurements for those bins.
+  s3_label_spec <- data.frame(
+    bin = c("20:29000001-3e+07", "16:6000001-7e+06", "8:3000001-4e+06"),
+    label = c("chr20:29e6-30e6", "chr16:6e6-7e6", "chr8:3e6-4e6"),
+    nudge_x = c(-0.065, 0.07, 0.065),
+    nudge_y = c(0.025, -0.045, -0.05),
+    stringsAsFactors = FALSE
+  )
+  label_index <- match(s3_label_spec$bin, s3_data$bin)
+  stopifnot(!anyNA(label_index), !anyDuplicated(s3_data$bin))
+  s3_labels <- cbind(
+    s3_data[label_index, c("bin", "CUIMC", "TCGA")],
+    s3_label_spec[, c("label", "nudge_x", "nudge_y")]
+  )
   
   figS3 <- ggplot(
     s3_data,
@@ -212,6 +230,20 @@ if(isTRUE(RUN_SUPPLEMENTARY)){
       fontface = "bold",
       size = 4.6
     ) +
+    ggrepel::geom_text_repel(
+      data = s3_labels,
+      aes(x = CUIMC, y = TCGA, label = label),
+      inherit.aes = FALSE,
+      nudge_x = s3_labels$nudge_x,
+      nudge_y = s3_labels$nudge_y,
+      size = 3.5,
+      color = "black",
+      segment.color = "grey45",
+      segment.size = 0.3,
+      min.segment.length = 0,
+      max.overlaps = Inf,
+      seed = 1234567
+    ) +
     scale_x_continuous(
       breaks = c(-0.2, 0, 0.2)
     ) +
@@ -223,8 +255,8 @@ if(isTRUE(RUN_SUPPLEMENTARY)){
       ylim = c(-0.46, 0.53)
     ) +
     labs(
-      x = "CNV frequency in CUIMC",
-      y = "CNV frequency in TCGA"
+      x = "Mean copy-number signal in AA-CUIMC",
+      y = "Mean copy-number signal in TCGA"
     ) +
     theme_classic(base_size = 14) +
     theme(

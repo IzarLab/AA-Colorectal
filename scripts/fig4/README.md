@@ -5,3 +5,5 @@
 A full rebuild recalculates SparCC and clustering. The random seed and execution order are explicit; cluster count and retained block sizes are model outputs rather than fixed figure inputs.
 
 Historical method sources: `historical_scripts/02_Microbial_analysis.R` and `historical_scripts/microbial_functions.R`.
+
+Figure 4B's left axis is the rank-biserial T-cell association effect. Negative values indicate higher TCRA-derived T-cell estimates when a species is present (enrichment); positive values indicate lower estimates (depletion). The right axis is the tumour/normal log odds ratio: negative values indicate tumour depletion and positive values indicate tumour enrichment. Displayed p-values compare the species-effect distribution in each cluster with the rejected-real reference group using two-sided Wilcoxon rank-sum tests.

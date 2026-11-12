@@ -170,7 +170,7 @@ if(isTRUE(RUN_SUPPLEMENTARY)){
     labs(
       title = "TCGA",
       x = NULL,
-      y = "CNV frequency"
+      y = "Mean copy-number signal"
     ) +
     theme_classic(base_size = 18) +
     theme(
